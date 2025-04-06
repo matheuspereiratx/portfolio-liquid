@@ -1,0 +1,14 @@
+{
+  "sections": {
+    "main": {
+      "type": "faceseek-widget",
+      "settings": {
+        "heading": "Keep your portfolio yours",
+        "widget": "face"
+      }
+    }
+  },
+  "order": [
+    "main"
+  ]
+}
